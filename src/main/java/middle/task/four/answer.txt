@@ -1,0 +1,1 @@
+На второй диаграмме показана Стратегия. DeliveryContext делегирует расчёт DeliveryStrategy. CourierDelivery и Pickup реализуют разные алгоритмы.
